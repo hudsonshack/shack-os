@@ -1,0 +1,1 @@
+var e=`/shack-os/assets/worker.min-32WLk7pY.js`;export{e as default};
